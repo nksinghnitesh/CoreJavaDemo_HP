@@ -1,0 +1,120 @@
+ ------------- Constants ============
+
+ Q1. what is Constant?
+ Ans:-> Constant is a special types of variables whose value can'be changed or modified during the program execution.
+===========
+Normal Variable
+
+ int age = 25
+ age = 30;   // Allowed
+ System.out.println(age);   output-30; --->
+ here in line 8 value is modified from age=25 to age=30, now going to execution means during the program execution
+ value can be changed in normal program but in Constant value can't be changed during the program execution likewise
+ below: but if you trying to change during the program execution then CE:- complilation error is throwing
+
+==========================================================
+ but in constant variable  --> Constant (final Variable)
+
+ final int age = 25;
+ age = 30;   // Compilation Error
+===================
+
+ ==> Constant is also called as final Variable.
+
+
+ Syntax:-->
+ [modifier] final <datatypes> <varName>=<value>;
+ ex:
+ final int A=99;
+ final String name="nksingh";
+ final double D1 = 9999.99;
+ ===============
+ =>
+ A variable that is declared as final and not initialized is called "blank final variable".
+ Syntax:=>
+ [Modifier] final <data Type> <varName>;
+ <varName>=<value>;
+ EX:->
+ final int A;
+ A=98;
+
+ => if the variable is declared as final and initialized in the same statement then in the class file compiler will
+ replace that variable with actual value.
+
+ This process is called "Compile-Time Constant Replacement" or Constant Inlining.
+
+ for EX: To understand in better way:->
+
+ Source Code:
+ final int x = 10;
+  System.out.println(x);
+  ====
+  Compiler transforms to:
+  System.out.println(10);
+  ====
+
+  another example
+
+  final int A = 10;
+  final int B = 20;
+  int C = A + B;
+
+  System.out.println(C);
+  means
+  System.out.println(30);
+
+  ========
+  here compiler knows whether A = 10  So:    int C = 10 + 20; then:-> int C = 30;
+                              B = 20
+
+                              Why Compiler Does This?   For performance.  Instead of:
+                                    Load A and Load B
+                                    Add
+                                  Store Result
+
+                              Compiler directly uses:
+                                        30
+                              Less work for JVM. Faster execution.
+
+                              ============
+
+                               final int B;
+                                      System.out.println(B);
+                                      /*  CE:->
+                                      java: variable B might not have been initialized
+                                      here complile time error is thrown because we know that once final variable declare you need to initialiaed
+                                      because
+                                   Local variables never receive default values from JVM, whether they are final or non-final.
+                                   Q. why jvm not assigned default value for local variable
+                                   ans:-> for ex:->
+                                   Actually the JVM never gets a chance here.Why?
+                                        Because compilation fails.
+                                        .java file
+                                   ↓
+                              Compiler checks code
+                                   ↓
+                              Compile Error
+                                   ↓
+                              No .class file generated
+                                   ↓
+                              JVM never runs
+                              For your code:
+                              final int B;
+
+                              System.out.println(B);the compiler stops the process before JVM starts.
+                              So the JVM never has an opportunity to assign anything.
+
+
+                              ==========
+                               final int i=9;
+                                      System.out.println(i);
+                                      System.out.println(i+90);// output 99;
+                                      /*
+                                      why because i is replaced by jvm here i=9 means the place of i =9 so 9+90=99-> output
+                                      means
+                                      System.out.println(i+90);
+                                      JVM Convert below likewise below:
+                                      System.out.println(9+90);/
+                                       */
+
+
