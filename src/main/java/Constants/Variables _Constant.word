@@ -1,0 +1,19 @@
+====================  summary ================
+1. Default value of char is either ASCII -0 or UNICODE \u0000.
+2. Default value of char is not space.
+3. JVM will not provide default value for Local Variable.
+4. Local Variable must be initialized before using.
+5. The Local Variable declared but not initialized and not used then that variable declaration statement will be
+removed by Compiler while translating to byte code.
+6. JVM will provide default value for instance Variable.
+7. Static variable can be accessed from static method (main method is also know as static method).
+8. JVM will provide default value for instance Variable.
+9. Instance variable cannot be accessed directly from static method(main method).
+10. You can't declare multiple variables of different data types in single variable declaration statement.
+11. You can declare multiple variable of same data types in a single statement.
+12. You can assign same value to multiple variables in a single statement.
+13. you can declare and initialize multiple variables of same data type in a single statement.
+14. We can't declare two variable with same name in same scope.
+15. Value of the variable can be changed any number of times during program execution.
+16. Value of the final variable can not be changed.
+17. We can't use const keyword to declare constant.

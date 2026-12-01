@@ -1,0 +1,49 @@
+1. Literals are the actual values.
+2. Literals will be assigned to variables or constants.
+3. Literals are also used to perform any operations.
+4. Constant values in programs are called as Literals.
+
+For Examples
+
+int a = 123;
+
+String str = "nksingh";
+
+here above Examples int & String are datatypes
+a & str is variables name
+123,"nksingh" => are values or Literals.
+
+    ============
+    LITERALS=> literals are two types 1. Numeric 2. Non-Numeric
+    1.Numeric-> two types I. UnSigned II. Signed
+    I. Unsigned-> only one types that is. -> char
+    whereas
+    II. Signed -> are two types (a.) Integral (b.) floating
+
+    2. Non-Numeric---> non-numeric are two types 1. boolean & 2. String
+
+    ========================
+    Boolean Literals:=====>
+    1. Boolean Literal can be assigned to a boolean data types variable.
+    2. There are two boolean literals I. true II. false
+
+    =========== Character Literals ================
+    1. Character literals is a single character enclosed with in single quotation mark.
+    2. Character literals can be assigned to char types variable only.
+
+
+    ========== Escape Sequence ===========
+    ==> ESCAPE SEQUENCE is a special notation which is used to represent some special characters
+     which can't be represented as it is.
+
+     for example of some Escape sequence character.
+     ESCAPE SEQUENCE                           DESCRIPTION
+    1. \t           => Tab space
+    2. \b           => Backspace
+    3. \n           => Newline
+    4. \r           => Carriage Return
+    5. \f           =>  Formfeed
+    6. \'           => Single Quotation Marks
+    7. \"           => Double quotation marks
+    8. \\           => Backslash character
+
