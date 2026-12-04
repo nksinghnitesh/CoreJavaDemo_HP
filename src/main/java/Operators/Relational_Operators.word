@@ -1,0 +1,144 @@
+================== Operators ===================
+1st we need to know about the Operators what is the operators and Operands are.
+
+for example are below:-->
+10 + 20   ==> here there are two operand and one operator
+operand = 10 and 20
+Operator = + so this +(plus sign) is the operator and number(10,20) is operaand
+so till here we know that what is the operator and operand ...
+
+
+Operator:-> Operator are used to perform operation by using the operands.
+There are three types of operator dependending on the number of operands required.
+
+1. Unary Operator:--> Only one operand is required.
+for ex:-> int a =99;
+int b = -a;
+
+ 2. Binary Operator:-> Two Operands are required.
+
+ 3. Ternary Operator :-> Three Operators are required.
+
+ ==========================================
+ FOLLOWING ARE THE TYUPES OF OPERATOR DEPENDING ON THE OPERATION:-->
+ 1.) Airthmetic Operators :->
+                            i. Unary Arithmetic Operators
+                            ii. Binary Arithmetic Operators
+
+ 2.) String Concatenation Operator
+ 3.) Assignment Operator
+                        i.) Simple Assignment Operator
+                        ii.) Compound Assignment Operators
+
+ 4.) Increment & Decrement Operators
+ 5.) Relational Operators
+ 6.) Logical Operators
+ 7.) new Operator
+ 8.) instanceOf Operator
+ 9.) Conditional or Ternary Operator
+ 10.) Bitwise Operators
+
+
+ 1.)======= ARITHMETIC OPERATORS =====================
+ 1.) Arithmetic Operators:->  Arithmetic Operators are used to form arithmetic
+ expression to perform the arithemetic operations.
+ => Operands used in arithemetic expresaion can be of numeric types of char type.
+ => Result of arithemetic expression is always int or wider then in type.
+
+
+
+ ================== Relational Operators ===================
+ 5.) Relational Operators
+
+=> These are binary operators.
+=>  Relational Operators forms the relational expressions.
+=> Result of relation expression is boolean type i.e true or false.
+
+                COMPARISON OPERATORS                 DESCRIPTION
+                >                                     Greater than
+                <                                     Less than
+                >=                                    Greater than or equal to
+                <=                                    Less than or equal to
+
+ => Operands of Comparison Operators must be numeric or char type.
+
+
+                EQUALITY Operators                  Description
+                ==                                      Equal to
+                !=                                      Not equal to
+
+   => Operands of Equality Operators can be numeric, char, boolean of reference type.
+
+
+
+   ======================= Logical Operatos ==============
+   6.) Logical Operators
+
+   => Logical operators are used to form logical expressions.
+   => The operands of these operators will be boolean types.
+   => Result of logical experession wll be boolean type i.e. true or false
+
+                        Logical Operator        Description
+                        !                          Logical Not
+                        &&                         Logical AND
+                        ||                         Logical OR
+
+   a.) LOGICAL NOT->  it is unary operator. and it is used to inverse the result
+
+                                        OPERAND             Result
+                                        true                   false
+                                        false                  true
+
+    ====== LOGICAL OR(||) and LOGICAL AND(&&) =======================
+    => These are binary operators.
+    => Logical OR and Logical AND operators are used to combine two relational expression to from logical expression
+
+    EX:->
+            (a>b) && (a>c)   => Logical AND
+            (a<b) || (a<c)   => Logical OR
+
+            ======== LOGICAL AND (&&) ==============
+
+            Logical AND (&&) :-> Result of Logical AND is true if both operands are true otherwise false.
+
+                            OP1        OP2          Result (OP1 && OP2)
+                            true       true             true
+                            true       false            false
+                            false      true             false
+                            false      false            false
+
+   =============== LOGICAL OR (||) =====================
+   Logical OR(||) :-> Result of Logical OR is false if both the operands are false otherwise true.
+
+                                OP1         OP2             RESULT (OP1 || OP2)
+                                false       false               false
+                                false       true                 true
+                                true        false                true
+                                true        true                 true
+
+
+
+
+  ================ new Operator =============================
+  new Operator:--> this new operator is used to create the new Object for the class.
+  => it returns of the address of newly created objec.
+
+
+=================== InstanceOf Operator =============================
+Instanceof Operator:-->  it is used to check whether the given Object belongs to specific class or not.
+=> Result of Instanceof Operator is boolean type
+=> it returns true if given Object belongs to specified class otherwise false.
+=> it is also called as " TYPE COMPARISION OPERATOR".
+
+SYNTAX:->
+<referenceVariable> instanceof <className>
+
+
+VVI point:->
+==================== Conditional Operator ===================
+Conditinal Operator:-->   it is a ternary operator.
+
+=> <Operand1>?<Operand2> : <Operand3>
+==> Operand1 must be boolean type.
+==> if Operand1 is true then Operand2 will be returned otherwise Operand3 will be returned.
+
