@@ -1,0 +1,5 @@
+================= STRING LITERALS==============
+
+String Literals:-->String Literals is a collection of zero or more characters enclosed between double quotation marks.
+2. String Literals can be assigned to reference variable of type String.
+3. String Literals will be represented as char array in memeory.
