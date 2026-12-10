@@ -1,0 +1,25 @@
+Looping control statement are also called as Iteratiojn statements.
+These statements are used to execute a bloc of statement repetedly
+An expression is required for looping control statements which returns boolean value.
+Blocak notation is mandatory when looping block has more than one statement.
+bloc notation is optional when looping block has only one statement.
+when you declare any variable within loop block when that variable can be accessed within that block only . it can't
+be accessed from outside that block.
+
+For Statement
+============
+Syntax
+
+for(<Initialization>;<Condition>;<updation>) {
+
+
+}
+
+=========== Always remember ===========
+Initalization -> checking the condition--> so if the condition is false the execution will stop..--> But if condition
+is true then execute loopbody --> after that Updateion will happend -->again condition check if its true then same
+process will happen again & again...
+
+==> point to remember-->
+initialization happened only once, then the condition check and execute first then only the updation process
+will be came in action.
